@@ -1,0 +1,1 @@
+Recopilar y analizar información.
